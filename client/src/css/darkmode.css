@@ -1,0 +1,74 @@
+/* Dark Mode Theme Variables Map Overrides */
+body.dark-theme {
+  --color-bg-warm: #0f1012;          /* Charcoal Black Base */
+  --color-surface: #18191b;          /* Soft Card Dark Layer */
+  --color-surface-low: #222428;      /* Hover states */
+  --color-neutral-dark: #f3f4f6;     /* Pristine Off-White Text */
+  --color-neutral-medium: #d1d5db;
+  --color-neutral-light: #9ca3af;    /* Silver Muted Text */
+  --color-border: #2d3135;
+  --color-border-light: #24272a;
+
+  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 6px 16px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.4);
+  --shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.5);
+}
+
+/* Specific component overrides for dark mode blending */
+body.dark-theme .navbar-header {
+  background-color: rgba(24, 25, 27, 0.9);
+}
+
+body.dark-theme .mobile-nav-bar {
+  background-color: rgba(24, 25, 27, 0.95);
+}
+
+body.dark-theme .glass-pill {
+  background: rgba(24, 25, 27, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+body.dark-theme .categories-container {
+  background-color: rgba(15, 16, 18, 0.95);
+}
+
+body.dark-theme .profile-button {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .dropdown-menu {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .auth-panel-card {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .stays-form-card {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .booking-sticky-card {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .mobile-sticky-reserve {
+  background-color: rgba(24, 25, 27, 0.95);
+}
+
+body.dark-theme .dashboard-panel {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .social-divider-text {
+  background-color: var(--color-surface);
+}
+
+body.dark-theme .data-table tr:hover td {
+  background-color: var(--color-surface-low);
+}
+
+body.dark-theme .data-table th {
+  background-color: var(--color-surface-low);
+}
