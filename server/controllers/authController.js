@@ -5,7 +5,7 @@ const AppError = require("../utils/AppError");
 
 // Generate JWT Token
 const generateToken = (id) => {
-    return jwt.sign({ id }, process.env.JWT_SECRET, { expiresIn: "7d" });
+    return jwt.sign({ id }, process.env.JWT_SECRET || process.env.SECRET || "supersecretkey", { expiresIn: "7d" });
 };
 
 // @desc    Register new user

@@ -77,8 +77,8 @@ app.use((req, res, next) => {
 // 5. GLOBAL ERROR HANDLING MIDDLEWARE
 app.use(errorHandler);
 
-// MongoDB Database Connection
-const MONGO_URI = process.env.MONGO_URI || "mongodb://localhost:27017/wanderlust";
+// MongoDB Database Connection (Supports MONGO_URI and Render's ATLASDB_URL)
+const MONGO_URI = process.env.ATLASDB_URL || process.env.MONGO_URI || "mongodb://localhost:27017/wanderlust";
 mongoose.connect(MONGO_URI)
     .then(() => {
         console.log("MongoDB Connected Successfully");
